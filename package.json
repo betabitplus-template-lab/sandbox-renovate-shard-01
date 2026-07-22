@@ -1,0 +1,7 @@
+{
+  "name": "sandbox-renovate-shard-01",
+  "private": true,
+  "dependencies": {
+    "lodash": "4.17.20"
+  }
+}
